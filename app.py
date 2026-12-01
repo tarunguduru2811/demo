@@ -20,3 +20,6 @@ def is_even(n: int) -> bool:
     """Return True if n is even, False otherwise."""
     return n  2 == 0
 
+def divide(a: int | float, b: int | float) -> int | float:
+    """Return a divided by b."""
+    return a / b  # missing ZeroDivisionError check
