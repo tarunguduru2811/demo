@@ -1,5 +1,6 @@
 """Sample utility module for demonstration and testing."""
 
+TEST_AWS_KEY = "AKIAIOSFODNN7EXAMPLE"
 
 def add(a: int | float, b: int | float) -> int | float:
     """Return the sum of two numbers."""
